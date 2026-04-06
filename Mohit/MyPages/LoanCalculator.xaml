@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Mohit.MyPages.LoanCalculator"
+             Title="LoanCalculator"
+             BackgroundColor="#F2F2F5"
+             Shell.NavBarIsVisible="False">
+    
+    <Grid Padding="20">
+        <Grid RowDefinitions="Auto,Auto,Auto,Auto" RowSpacing="15">
+            <Grid Grid.Row="0" ColumnDefinitions="Auto,*" ColumnSpacing="20">
+                <Image Source="back.png" HeightRequest="25" Margin="10,0,0,0"/>
+                <Label Grid.Column="1" Text="Loan Calculator" TextColor="Black" VerticalTextAlignment="Center" />
+            </Grid>
+            
+            <Grid Grid.Row="1" RowDefinitions="Auto,Auto" RowSpacing="5">
+                <Label Text="Local Type*"
+                       TextColor="Black"/>
+
+                <Border  Grid.Row="1"
+                        Stroke="#E0E0E0"
+                               StrokeThickness="1"
+                               StrokeShape="RoundRectangle 12"
+                               BackgroundColor="White">
+                    <Grid ColumnDefinitions="*,Auto">
+                               <Entry
+                               Placeholder="Enter text"
+                               BackgroundColor="Transparent"
+                               TextColor="#333"
+                               PlaceholderColor="#999"
+                               Margin="10,5"/>
+
+                       
+
+                    
+                           <Image Grid.Column="1"
+                           Source="down.png"
+                           HeightRequest="18"
+                           WidthRequest="18"
+                           VerticalOptions="Center" 
+                                  Margin="0,0,12,0"
+                                  />
+                   
+                    </Grid>
+                </Border>
+            </Grid>
+
+            <Grid Grid.Row="2" RowDefinitions="Auto,Auto" RowSpacing="5">
+                <Label Text="Requist Amount*" TextColor="Black"/>
+
+                <Frame Grid.Row="2"
+                       CornerRadius="12"
+                       Padding="0"
+                       BorderColor="#E0E0E0"
+                       BackgroundColor="White"
+                       HasShadow="False">
+
+                    <Entry Placeholder="eq: 5,000"
+                           Keyboard="Numeric"
+                           Margin="10,5"
+                           TextColor="#333"
+                           PlaceholderColor="#999"
+                           />
+                </Frame>
+            </Grid>
+
+            <Grid Grid.Row="3" ColumnDefinitions="*,*" ColumnSpacing="20">
+                <Button Grid.Column="0" 
+                        Text="Cancel" 
+                        BackgroundColor="#FF6B6B" 
+                        TextColor="White" 
+                        CornerRadius="10"
+                        HeightRequest="50"
+                        Clicked="ClickedDeviceChange">
+
+                    <Button.Shadow>
+                        <Shadow 
+                        Brush="Black"
+                        Opacity="0.4"
+                        Offset="2,4"
+                        Radius="10"
+                         />
+                    </Button.Shadow>
+
+                </Button>
+
+
+                <Button Grid.Column="1" 
+                        Text="Submit" 
+                        BackgroundColor="#00C2A0" 
+                        TextColor="White" 
+                        CornerRadius="10"
+                        HeightRequest="50">
+
+                    <Button.Shadow>
+                        <Shadow 
+                        Brush="Black"
+                        Opacity="0.4"
+                        Offset="2,4"
+                        Radius="10"/>
+                    </Button.Shadow>
+
+                </Button>
+            </Grid> 
+                
+            
+        </Grid>
+        
+        
+    </Grid>
+
+</ContentPage>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Mohit.MyPages.Tour"
+              BackgroundColor="#F2F2F5"
+              Shell.NavBarIsVisible="False"
+             Title="Tour">
+    <Grid RowDefinitions="Auto,*" Padding="20">
+        <Grid Grid.Row="0" ColumnDefinitions="Auto,*" ColumnSpacing="20">
+            <Image Source="back.png" HeightRequest="25" Margin="10,0,0,0"/>
+            <Label Grid.Column="1" Text="Tour" TextColor="Black" VerticalTextAlignment="Center" />
+        </Grid>
+        <Grid Grid.Row="1">
+            <Button Grid.Column="1" 
+                 Margin="50"
+     Text="Start Tour" 
+     BackgroundColor="#00C2A0" 
+     TextColor="White" 
+     CornerRadius="10"
+     HeightRequest="50"
+      Clicked="next">
+
+                <Button.Shadow>
+                    <Shadow 
+     Brush="Black"
+     Opacity="0.4"
+     Offset="2,4"
+     Radius="10"/>
+                </Button.Shadow>
+
+            </Button>
+        </Grid>
+    </Grid>
+</ContentPage>

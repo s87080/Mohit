@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Mohit.MyPages.EsiLedger"
+             Title="EsiLedger"
+             BackgroundColor="#F2F2F5"
+             Shell.NavBarIsVisible="False">
+    <Grid RowDefinitions="Auto,Auto,*,Auto" Padding="20" RowSpacing="10">
+        <Grid Grid.Row="0" ColumnDefinitions="Auto,*" ColumnSpacing="20">
+            <Image Source="back.png" HeightRequest="25" Margin="10,0,0,0"/>
+            <Label Grid.Column="1" Text="Esi Ledger" TextColor="Black" VerticalTextAlignment="Center" />
+        </Grid>
+
+        <Border Grid.Row="1" Padding="5" BackgroundColor="#C8F1E7" StrokeShape="RoundRectangle 10" StrokeThickness="0">
+            <Grid ColumnDefinitions="Auto, *, Auto" Padding="8">
+                <Image Grid.Column="0" Source="left" HeightRequest="20" />
+                <Label Grid.Column="1" Text="2026-2027" HorizontalOptions="Center" VerticalOptions="Center" TextColor="#444444" FontAttributes="Bold"/>
+                <Image Grid.Column="2" Source="right" HeightRequest="20"/>
+            </Grid>
+
+            <Border.Shadow>
+                <Shadow
+             Brush="Black"
+             Opacity="0.25"
+             Offset="2,4"
+             Radius="10"/>
+            </Border.Shadow>
+
+        </Border>
+
+        <Grid Grid.Row="2">
+            <Image Source="main.jpeg" Aspect="AspectFit"></Image>
+        </Grid>
+
+        <Button
+            Text="Next"
+            Grid.Row="3"
+            Clicked="next"/>
+
+    </Grid>
+    
+</ContentPage>

@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Mohit.MyPages.AdvanceRequest"
+            BackgroundColor="#F2F2F5"
+            Shell.NavBarIsVisible="False"
+             Title="AdvanceRequest">
+    <Grid RowDefinitions="Auto,Auto,Auto,*"
+          Padding="20"
+          RowSpacing="30">
+
+        <!-- ================= HEADER ================= -->
+        <Grid Grid.Row="0" ColumnDefinitions="Auto,*" ColumnSpacing="20">
+
+            <Image Source="back.png"
+                   HeightRequest="25"
+                   Margin="10,0,0,0"/>
+
+            <Label Grid.Column="1"
+                   Text="Advance Request"
+                   TextColor="Black"
+                   FontSize="18"
+                   VerticalTextAlignment="Center"/>
+        </Grid>
+
+
+        <!-- ================= TABS + CONTENT ================= -->
+        <VerticalStackLayout Grid.Row="1" Spacing="20">
+
+            <!-- TABS -->
+            <Grid ColumnDefinitions="*,*,*">
+
+                <!-- Pending -->
+                <VerticalStackLayout Grid.Column="0">
+                    <Label x:Name="PendingTab"
+                           Text="Pending"
+                           TextColor="#20B2AA"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center">
+
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="PendingClicked"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+
+                    <BoxView x:Name="pendingLine"
+                             HeightRequest="3"
+                             BackgroundColor="#6A4C93"
+                             Margin="20,6,20,0"/>
+                </VerticalStackLayout>
+
+
+                <!-- Approved -->
+                <VerticalStackLayout Grid.Column="1">
+                    <Label x:Name="ApprovedTab"
+                           Text="Approved"
+                           TextColor="#66BB6A"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center">
+
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="ApprovedClicked"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+
+                    <BoxView x:Name="approvedLine"
+                             HeightRequest="3"
+                             IsVisible="False"
+                             BackgroundColor="#6A4C93"
+                             Margin="20,6,20,0"/>
+                </VerticalStackLayout>
+
+
+                <!-- Rejected -->
+                <VerticalStackLayout Grid.Column="2">
+                    <Label x:Name="RejectedTab"
+                           Text="Cancelled"
+                           TextColor="#EF5350"
+                           FontAttributes="Bold"
+                           HorizontalOptions="Center"
+                           HorizontalTextAlignment="Center">
+
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="RejectedClicked"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+
+                    <BoxView x:Name="rejectedLine"
+                             HeightRequest="3"
+                             IsVisible="False"
+                             BackgroundColor="#6A4C93"
+                             Margin="20,6,20,0"/>
+                </VerticalStackLayout>
+
+            </Grid>
+
+
+            <!-- ================= CONTENT AREA ================= -->
+            <Grid>
+
+                <!-- Pending -->
+                <VerticalStackLayout x:Name="PendingContent"
+                                     VerticalOptions="Start"
+                                     Spacing="10">
+                </VerticalStackLayout>
+
+            </Grid>
+            <Grid>
+
+                <!-- Pending -->
+                <VerticalStackLayout x:Name="ApprovedContent"
+                         VerticalOptions="Start"
+                         Spacing="10">
+                </VerticalStackLayout>
+
+            </Grid>
+            <Grid>
+
+                <!-- Pending -->
+                <VerticalStackLayout x:Name="RejectedContent"
+                         VerticalOptions="Start"
+                         Spacing="10">
+                </VerticalStackLayout>
+
+            </Grid>
+
+        </VerticalStackLayout>
+
+
+        <!-- ================= BOTTOM IMAGE ================= -->
+        <Grid Grid.Row="2">
+            <Image Source="main.jpeg"
+                   Aspect="AspectFit"/>
+        </Grid>
+
+
+        <!-- ================= BUTTON ================= -->
+        <Grid Grid.Row="3" Padding="10" VerticalOptions="End">
+            <Frame BackgroundColor="#00C2A0"
+     CornerRadius="15"
+     HeightRequest="60"
+     WidthRequest="60"
+     HasShadow="True"
+     HorizontalOptions="End"
+     VerticalOptions="End"
+     Padding="0">
+
+                <Grid>
+                    <Label Text="+"
+             FontSize="30"
+             HorizontalOptions="Center"
+             VerticalOptions="Center"
+             TextColor="#5A3FA0">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnAddClicked"/>
+                        </Label.GestureRecognizers>
+                    </Label>
+                </Grid>
+
+            </Frame>
+        </Grid>
+
+    </Grid>
+</ContentPage>

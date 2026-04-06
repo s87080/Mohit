@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Mohit.MyPages.TrackAttendence"
+              BackgroundColor="#F2F2F5"
+              Shell.NavBarIsVisible="False"
+             Title="TrackAttendence">
+    <Grid RowDefinitions="Auto,*,Auto" Padding="20">
+        <Grid Grid.Row="0" ColumnDefinitions="Auto,*" ColumnSpacing="20">
+            <Image Source="back.png" HeightRequest="25" Margin="10,0,0,0"/>
+            <Label Grid.Column="1" Text="Track Attendance" TextColor="Black" VerticalTextAlignment="Center" />
+        </Grid>
+        <Grid Grid.Row="1" >
+            <Image Source="main.jpeg" Aspect="AspectFit"/>
+        </Grid>
+
+        <Button Grid.Row="2" Text="Esi" Clicked="ClickedESI"/>
+    </Grid>
+</ContentPage>
